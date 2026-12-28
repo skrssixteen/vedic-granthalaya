@@ -72,7 +72,14 @@
     .library-hero { position: relative; isolation: isolate; overflow: hidden; background: #202d25; color: #fff8e3; }
     .library-hero > img { position: absolute; z-index: -2; right: 0; top: 0; width: 72%; height: 100%; object-fit: cover; object-position: 62% 52%; }
     .hero-panel { background: linear-gradient(90deg, #202d25 18%, rgba(32,45,37,.97) 34%, rgba(32,45,37,.84) 46%, rgba(32,45,37,.24) 68%, transparent 88%); }
-    .hero-panel .wrap { padding-block: clamp(36px, 4.4vw, 66px); }
+    .hero-panel .wrap { padding-block: clamp(36px, 4.4vw, 66px); display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; flex-wrap: wrap; }
+    .hero-left { flex: 1 1 420px; min-width: 0; }
+    .hero-creator { flex: 0 1 auto; text-align: right; background: rgba(22, 33, 27, 0.80); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(241, 223, 182, 0.42); border-right: 4px solid #f1dfb6; border-radius: 4px; padding: 18px 24px; max-width: 500px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.30); }
+    .hero-creator-label { font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #dfcba4; margin: 0 0 6px; }
+    .hero-creator-name { font-family: var(--serif); font-size: clamp(24px, 2.5vw, 38px); font-weight: 700; line-height: 1.08; letter-spacing: .01em; color: #fff8e3; margin: 0 0 8px; }
+    .hero-creator-role { font-size: clamp(16px, 1.35vw, 21px); font-weight: 700; color: #f1dfb6; letter-spacing: .02em; margin: 0 0 5px; }
+    .hero-creator-affil { font-size: clamp(12.5px, 0.95vw, 14px); color: #ebe2cc; line-height: 1.45; margin: 0; }
+    @media (max-width: 860px) { .hero-creator { text-align: left; border-right: 1px solid rgba(241, 223, 182, 0.42); border-left: 4px solid #f1dfb6; width: 100%; max-width: none; } }
     .hero-sanskrit { color: #dfcba4; letter-spacing: .04em; font: 500 clamp(17px, 1.5vw, 22px)/1.4 var(--deva); }
     .library-hero h1 { margin: 10px 0 16px; font-size: clamp(50px, 5.8vw, 84px); line-height: .95; letter-spacing: -.045em; }
     .library-hero h1 em { color: var(--gold-soft); font-weight: inherit; font-style: italic; }
@@ -233,13 +240,21 @@
       <img src="assets/hero.jpg" width="1280" height="720" alt="Scholars studying palm-leaf scriptures beneath a sacred banyan tree beside a tranquil river at sunrise.">
       <div class="hero-panel">
         <div class="wrap">
-          <p lang="sa" class="hero-sanskrit">वैदिक ग्रन्थालय</p>
-          <h1 id="hero-title">Vedic<br><em>Granthalaya</em></h1>
-          <p class="hero-summary">Read and listen to the Bhagavad Gita, 108 Upanishads, and all Four Vedas (29,363 verses &amp; mantras) with sacred Tanpura audio, recitation, 9 Indian scripts, and 32 languages.</p>
-          <div class="hero-btns">
-            <a class="library-action" href="#collections">Browse 6 collections ↓</a>
-            <button type="button" id="hero-tanpura-btn" class="library-action ghost">♫ Start Sacred Tanpura</button>
+          <div class="hero-left">
+            <p lang="sa" class="hero-sanskrit">वैदिक ग्रन्थालय</p>
+            <h1 id="hero-title">Vedic<br><em>Granthalaya</em></h1>
+            <p class="hero-summary">Read and listen to the Bhagavad Gita, 108 Upanishads, and all Four Vedas (29,363 verses &amp; mantras) with sacred Tanpura audio, recitation, 9 Indian scripts, and 32 languages.</p>
+            <div class="hero-btns">
+              <a class="library-action" href="#collections">Browse 6 collections ↓</a>
+              <button type="button" id="hero-tanpura-btn" class="library-action ghost">♫ Start Sacred Tanpura</button>
+            </div>
           </div>
+          <aside class="hero-creator" aria-label="Curator and designation">
+            <p class="hero-creator-label">Curated &amp; Presented By</p>
+            <p class="hero-creator-name">Shubham Kumar Singh</p>
+            <p class="hero-creator-role">Assistant Professor</p>
+            <p class="hero-creator-affil">Department of Science &amp; Humanities · S-VYASA Deemed to be University</p>
+          </aside>
         </div>
       </div>
     </section>
