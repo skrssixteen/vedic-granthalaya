@@ -1,0 +1,436 @@
+{
+  "title": "Crux of Vedic Granthalaya (Gita · 108 Upanishads · Four Vedas)",
+  "total_texts": 29363,
+  "languages": [
+    {
+      "code": "sa",
+      "name": "Sanskrit",
+      "native": "संस्कृतम्",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "वैदिकग्रन्थालयः सनातनज्ञानत्रिवेणीं समाहरति—चत्वारो वेदा ऋतं सृष्टिसामञ्जस्यं च प्रकाशयन्ति, अष्टोत्तरशतोपनिषद आत्मब्रह्मैक्यं बोधयन्ति, श्रीमद्भगवद्गीता च तज्ज्ञानं निष्कामकर्मयोगे परिणमयति।",
+      "vedas_essence": "एकं सद्विप्रा बहुधा वदन्ति — सत्यम्, ऋतम्, यज्ञः, विश्वबन्धुत्वं च वेदानां मूलतत्त्वम्।"
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "वैदिक ग्रन्थालय सनातन ज्ञान की त्रिवेणी को एक साथ प्रस्तुत करता है—चारों वेद ब्रह्माण्डीय ऋत और समरसता का दर्शन कराते हैं, १०८ उपनिषद् आत्मा और ब्रह्म की एकता का बोध कराते हैं, तथा श्रीमद्भगवद्गीता उसी ज्ञान को निष्काम कर्मयोग में रूपांतरित करती है।",
+      "vedas_essence": "चारों वेदों का सार यह है कि परम सत्य एक है जिसे ज्ञानी अनेक नामों से पुकारते हैं; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता और समग्र कल्याण ही जीवन का मार्ग है।"
+    },
+    {
+      "code": "bn",
+      "name": "Bengali",
+      "native": "বাংলা",
+      "group": "indian",
+      "speech": "bn-IN",
+      "essence": "বৈদিক গ্রন্থালয় সনাতন জ্ঞানের ত্রিবেণীকে একত্র করে—চার বেদ মহাজাগতিক ঋত ও সম্প্রীতির দর্শন দেয়, ১০৮ উপনিষদ আত্মা ও ব্রহ্মের একত্ব জাগ্রত করে, এবং ভগবদ্গীতা সেই উপলব্ধিকে নিষ্কাম কর্মযোগে রূপান্তরিত করে।",
+      "vedas_essence": "চার বেদের মূল কথা হলো পরম সত্য এক, জ্ঞানীরা তাকে বহু নামে ডাকেন; বিশ্বজনীন শৃঙ্খলা (ঋত), নিঃস্বার্থ যজ্ঞ, প্রকৃতির সাথে সামঞ্জস্য এবং বিশ্বকল্যাণই জীবনের পথ।"
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "native": "मराठी",
+      "group": "indian",
+      "speech": "mr-IN",
+      "essence": "वैदिक ग्रंथालय सनातन ज्ञानाची त्रिवेणी एकत्र आणते—चार वेद वैश्विक ऋत व समरसता दर्शवतात, १०८ उपनिषदे आत्मा व ब्रह्म यांचे ऐक्य जागवतात, आणि भगवद्गीता ते ज्ञान निष्काम कर्मयोगात रूपांतरित करते.",
+      "vedas_essence": "चारही वेदांचे सार असे की परम सत्य एकच आहे, ज्याला ज्ञानी अनेक नावांनी संबोधतात; विश्वनियम (ऋत), निःस्वार्थ यज्ञ, निसर्गसमरसता आणि विश्वकल्याण हाच खरा धर्म आहे."
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "group": "indian",
+      "speech": "te-IN",
+      "essence": "వైదిక గ్రంథాలయం సనాతన జ్ఞాన త్రివేణిని ఏకం చేస్తుంది—నాలుగు వేదాలు విశ్వ నియమం (ఋతం) మరియు సామరస్యాన్ని చూపుతాయి, 108 ఉపనిషత్తులు ఆత్మ-బ్రహ్మ ఐక్యాన్ని బోధిస్తాయి, భగవద్గీత ఆ జ్ఞానాన్ని నిష్కామ కర్మయోగంగా మారుస్తుంది.",
+      "vedas_essence": "నాలుగు వేదాల సారం: పరమ సత్యం ఒక్కటే, జ్ఞానులు దానిని అనేక పేర్లతో పిలుస్తారు; విశ్వధర్మం (ఋతం), నిస్వార్థ యజ్ఞం, ప్రకృతితో సామరస్యం మరియు లోకకళ్యాణమే జీవన మార్గం."
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "native": "தமிழ்",
+      "group": "indian",
+      "speech": "ta-IN",
+      "essence": "வைதிக கிரந்தாலயம் சனாதன ஞானத்தின் முக்கூடலை இணைக்கிறது—நான்கு வேதங்கள் பிரபஞ்ச ஒழுங்கையும் (ருதம்) நல்லிணக்கத்தையும் காட்டுகின்றன; 108 உபநிடதங்கள் ஆன்மா-பிரம்ம ஒற்றுமையை உணர்த்துகின்றன; பகவத் கீதை அதனை நிஷ்காம கர்மயோகமாக மாற்றுகிறது.",
+      "vedas_essence": "நான்கு வேதங்களின் சாரம்: பரம சத்தியம் ஒன்றே, அறிஞர்கள் அதனைப் பல பெயர்களில் அழைக்கின்றனர்; பிரபஞ்ச ஒழுங்கு (ருதம்), தன்னலமற்ற வேள்வி, இயற்கையோடு இயைந்த வாழ்வு மற்றும் உலக நலமே அறவழி."
+    },
+    {
+      "code": "gu",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "group": "indian",
+      "speech": "gu-IN",
+      "essence": "વૈદિક ગ્રંથાલય સનાતન જ્ઞાનની ત્રિવેણીને એકત્ર કરે છે—ચાર વેદો બ્રહ્માંડીય ઋત અને સમરસતા દર્શાવે છે, ૧૦૮ ઉપનિષદો આત્મા અને બ્રહ્મની એકતાનો બોધ આપે છે, અને ભગવદ્ગીતા તે જ્ઞાનને નિષ્કામ કર્મયોગમાં રૂપાંતરિત કરે છે.",
+      "vedas_essence": "ચારેય વેદોનો સાર એ છે કે પરમ સત્ય એક જ છે, જેને જ્ઞાનીઓ અનેક નામોથી ઓળખે છે; બ્રહ્માંડીય નિયમ (ઋત), નિઃસ્વાર્થ યજ્ઞ, પ્રકૃતિ સાથે સંવાદિતા અને વિશ્વકલ્યાણ એ જ જીવનનો માર્ગ છે."
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "native": "اردو",
+      "group": "indian",
+      "speech": "ur-PK",
+      "essence": "ویدک گرنتھالیہ سناتن علم کی تین دھاراؤں کو یکجا کرتا ہے: چاروں وید کائناتی نظام (رِت) اور ہم آہنگی سکھاتے ہیں، 108 اپنشد آتما اور برہم کی وحدت بیان کرتے ہیں، اور بھگود گیتا اس عرفان کو بے لوث عمل (نشکام کرم) میں ڈھالتی ہے۔",
+      "vedas_essence": "چاروں ویدوں کا خلاصہ یہ ہے کہ اصل حقیقت ایک ہی ہے جسے اہلِ علم مختلف ناموں سے پکارتے ہیں؛ کائناتی نظام (رِت)، بے غرض خدمت، فطرت سے ہم آہنگی اور عالمی فلاح ہی زندگی کی راہ ہے۔"
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "group": "indian",
+      "speech": "kn-IN",
+      "essence": "ವೈದಿಕ ಗ್ರಂಥಾಲಯವು ಸನಾತನ ಜ್ಞಾನದ ತ್ರಿವೇಣಿಯನ್ನು ಒಗ್ಗೂಡಿಸುತ್ತದೆ—ನಾಲ್ಕು ವೇದಗಳು ವಿಶ್ವನಿಯಮ (ಋತ) ಮತ್ತು ಸಾಮರಸ್ಯವನ್ನು ತೋರಿಸುತ್ತವೆ, 108 ಉಪನಿಷತ್ತುಗಳು ಆತ್ಮ-ಬ್ರಹ್ಮ ಐಕ್ಯವನ್ನು ಬೋಧಿಸುತ್ತವೆ, ಮತ್ತು ಭಗವದ್ಗೀತೆಯು ಅದನ್ನು ನಿಷ್ಕಾಮ ಕರ್ಮಯೋಗವಾಗಿಸುತ್ತದೆ.",
+      "vedas_essence": "ನಾಲ್ಕು ವೇದಗಳ ಸಾರವೆಂದರೆ ಪರಮ ಸತ್ಯವು ಒಂದೇ ಆಗಿದೆ, ಜ್ಞಾನಿಗಳು ಅದನ್ನು ಹಲವು ಹೆಸರುಗಳಿಂದ ಕರೆಯುತ್ತಾರೆ; ವಿಶ್ವನಿಯಮ (ಋತ), ನಿಸ್ವಾರ್ಥ ಯಜ್ಞ, ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯ ಮತ್ತು ಲೋಕಕಲ್ಯಾಣವೇ ಜೀವನದ ದಾರಿ."
+    },
+    {
+      "code": "or",
+      "name": "Odia",
+      "native": "ଓଡ଼ିଆ",
+      "group": "indian",
+      "speech": "or-IN",
+      "essence": "ବୈଦିକ ଗ୍ରନ୍ଥାଳୟ ସନାତନ ଜ୍ଞାନର ତ୍ରିବେଣୀକୁ ଏକତ୍ର କରେ—ଚାରି ବେଦ ବିଶ୍ୱ ନିୟମ (ଋତ) ଓ ସମରସତା ପ୍ରକାଶ କରେ, ୧୦୮ ଉପନିଷଦ ଆତ୍ମା ଓ ବ୍ରହ୍ମର ଏକତା ବୋଧ କରାଏ, ଏବଂ ଭଗବଦ୍ଗୀତା ତାହାକୁ ନିଷ୍କାମ କର୍ମଯୋଗରେ ପରିଣତ କରେ।",
+      "vedas_essence": "ଚାରି ବେଦର ସାରମର୍ମ ହେଉଛି ପରମ ସତ୍ୟ ଏକ, ଜ୍ଞାନୀମାନେ ତାହାକୁ ବିଭିନ୍ନ ନାମରେ ଡାକନ୍ତି; ବିଶ୍ୱନିୟମ (ଋତ), ନିଃସ୍ୱାର୍ଥ ଯଜ୍ଞ, ପ୍ରକୃତି ସହିତ ସମନ୍ୱୟ ଏବଂ ବିଶ୍ୱକଲ୍ୟାଣ ହିଁ ଜୀବନର ପଥ।"
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "group": "indian",
+      "speech": "ml-IN",
+      "essence": "വൈദിക ഗ്രന്ഥാലയം സനാതന ജ്ഞാനത്തിന്റെ ത്രിവേണിയെ ഒന്നിപ്പിക്കുന്നു—നാല് വേദങ്ങൾ പ്രപഞ്ചക്രമവും (ഋതം) സമരസതയും കാട്ടുന്നു, 108 ഉപനിഷത്തുകൾ ആത്മ-ബ്രഹ്മ ഐക്യം ഉണർത്തുന്നു, ഭഗവദ്ഗീത അതിനെ നിഷ്കാമ കർമ്മയോഗമാക്കുന്നു.",
+      "vedas_essence": "നാല് വേദങ്ങളുടെയും സാരം ഇതാണ്: പരമസത്യം ഒന്നേയുള്ളൂ, ജ്ഞാനികൾ അതിനെ പല പേരുകളിൽ വിളിക്കുന്നു; പ്രപഞ്ചക്രമം (ഋതം), നിസ്വാർത്ഥ യജ്ഞം, പ്രകൃതിയുമായുള്ള പൊരുത്തം, ലോകക്ഷേമം എന്നിവയാണ് ജീവിതമാർഗ്ഗം."
+    },
+    {
+      "code": "pa",
+      "name": "Punjabi",
+      "native": "ਪੰਜਾਬੀ",
+      "group": "indian",
+      "speech": "pa-IN",
+      "essence": "ਵੈਦਿਕ ਗ੍ਰੰਥਾਲਿਆ ਸਨਾਤਨ ਗਿਆਨ ਦੀ ਤ੍ਰਿਵੇਣੀ ਨੂੰ ਇਕੱਠਾ ਕਰਦਾ ਹੈ—ਚਾਰੇ ਵੇਦ ਬ੍ਰਹਿਮੰਡੀ ਨਿਯਮ (ਰਿਤ) ਅਤੇ ਸਮਰਸਤਾ ਦਰਸਾਉਂਦੇ ਹਨ, 108 ਉਪਨਿਸ਼ਦ ਆਤਮਾ ਅਤੇ ਬ੍ਰਹਮ ਦੀ ਏਕਤਾ ਜਗਾਉਂਦੇ ਹਨ, ਅਤੇ ਭਗਵਦ ਗੀਤਾ ਉਸ ਗਿਆਨ ਨੂੰ ਨਿਸ਼ਕਾਮ ਕਰਮਯੋਗ ਵਿੱਚ ਬਦਲਦੀ ਹੈ।",
+      "vedas_essence": "ਚਾਰਾਂ ਵੇਦਾਂ ਦਾ ਸਾਰ ਇਹ ਹੈ ਕਿ ਪਰਮ ਸੱਚ ਇੱਕ ਹੈ ਜਿਸ ਨੂੰ ਗਿਆਨੀ ਅਨੇਕ ਨਾਵਾਂ ਨਾਲ ਪੁਕਾਰਦੇ ਹਨ; ਬ੍ਰਹਿਮੰਡੀ ਨਿਯਮ (ਰਿਤ), ਨਿਸ਼ਕਾਮ ਯੱਗ, ਕੁਦਰਤ ਨਾਲ ਸਾਂਝ ਅਤੇ ਸਰਬੱਤ ਦਾ ਭਲਾ ਹੀ ਜੀਵਨ ਦਾ ਰਾਹ ਹੈ।"
+    },
+    {
+      "code": "as",
+      "name": "Assamese",
+      "native": "অসমীয়া",
+      "group": "indian",
+      "speech": "bn-IN",
+      "essence": "বৈদিক গ্ৰন্থালয়ে সনাতন জ্ঞানৰ ত্ৰিবেণী একত্ৰিত কৰে—চাৰি বেদে মহাজাগতিক ঋত আৰু সম্প্ৰীতি দেখুৱায়, ১০৮ উপনিষদে আত্মা আৰু ব্ৰহ্মৰ একতা জাগ্ৰত কৰে, আৰু ভগৱদ্গীতাই সেই জ্ঞানক নিষ্কাম কৰ্মযোগত পৰিণত কৰে।",
+      "vedas_essence": "চাৰিওটা বেদৰ সাৰমৰ্ম হ'ল পৰম সত্য এক, জ্ঞানীসকলে তাক বহু নামেৰে মাতে; বিশ্বজনীন শৃংখলা (ঋত), নিঃস্বাৰ্থ যজ্ঞ, প্ৰকৃতিৰ সৈতে সমন্বয় আৰু বিশ্বকল্যাণেই জীৱনৰ পথ।"
+    },
+    {
+      "code": "mai",
+      "name": "Maithili",
+      "native": "मैथिली",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "वैदिक ग्रन्थालय सनातन ज्ञानक त्रिवेणी केँ एक ठाम आनैत अछि—चारि वेद ब्रह्माण्डीय ऋत आ समरसता देखबैत अछि, १०८ उपनिषद् आत्मा आ ब्रह्मक एकताक बोध करबैत अछि, आ भगवद्गीता ओहि ज्ञान केँ निष्काम कर्मयोग बनाबैत अछि।",
+      "vedas_essence": "चारू वेदक सार ई अछि जे परम सत्य एकहि अछि जकरा ज्ञानी लोकनि अनेक नाम सँ बजैत छथि; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता आ लोककल्याण जीवनक मार्ग अछि।"
+    },
+    {
+      "code": "ks",
+      "name": "Kashmiri",
+      "native": "कॉशुर",
+      "group": "indian",
+      "speech": "ur-PK",
+      "essence": "ویدک گرنتھالیہ چھُ سناتن گیانُک ترٛیوینی جمع کران—ژور وید کائناتی نظام، 108 اپنشد آتما تہٕ برہمُک اتحاد، تہٕ بھگود گیتا بے لوث کرم یوگ ہاوان چھِ۔",
+      "vedas_essence": "च्वन वेदन हुन्द सार छु ज़ि परम सत्य छु अकुय, यिथ आलिम वार्याह नावन सॅत्य बुलावनान छि; क़ायनातुक नियम (ऋत), निःस्वार्थ यज्ञ तॖ संसारुक भलाइ छु ज़िन्दगी हुन्द वथ।"
+    },
+    {
+      "code": "kok",
+      "name": "Konkani",
+      "native": "कोंकणी",
+      "group": "indian",
+      "speech": "mr-IN",
+      "essence": "वैदिक ग्रंथालय सनातन ज्ञानाची त्रिवेणी एकठांय हाडटा—चार वेद वैश्विक ऋत आनी समरसता दाखयतात, १०८ उपनिषदां आत्मा आनी ब्रह्माचे एकत्व शिकयतात, आनी भगवद्गीता तें ज्ञान निष्काम कर्मयोगांत रूपांतरीत करता.",
+      "vedas_essence": "चारूय वेदांचो सार असो की परम सत्य एकूच आसा, जाका ज्ञानी वेगवेगळ्या नांवांनी वळखतात; विश्वनियम (ऋत), निःस्वार्थ यज्ञ, निसर्गाकडेन एकरूपता आनी लोककल्याण होच खरो मार्ग आसा."
+    },
+    {
+      "code": "mni",
+      "name": "Manipuri",
+      "native": "মৈতৈলোন্",
+      "group": "indian",
+      "speech": "bn-IN",
+      "essence": "বৈদিক গ্ৰন্থালয়না বেদ মরি, উপনিষদ ১০৮ অমসুং ভগৱদ্গীতাগী সনাতন জ্ঞানবু অমত্তা ওইনা শমজিন্নৈ—সৃষ্টিগী নিয়ম (ঋত), আত্মা-ব্রহ্মগী অমত্তা ওইবা অমসুং নিষ্কাম কর্মযোগকী লম্বী তাকই।",
+      "vedas_essence": "বেদ মরিমক্কী মরুওইবা ৱাখল্লোনদি অশেংবা অচুম্বা অদু অমখক্তনি, লৌশিং লৈবশিংনা মদুবু তোঙান-তোঙানবা মিং কয়াদা কৌই; মালেমগী কাংলোন (ঋত), কত্থোকপা অমসুং মীওইবগী য়াইফবনা পুন্সিগী লম্বীনি।"
+    },
+    {
+      "code": "ne",
+      "name": "Nepali",
+      "native": "नेपाली",
+      "group": "indian",
+      "speech": "ne-NP",
+      "essence": "वैदिक ग्रन्थालयले सनातन ज्ञानको त्रिवेणीलाई एकीकृत गर्छ—चार वेदले ब्रह्माण्डीय ऋत र समरसता देखाउँछन्, १०८ उपनिषद्ले आत्मा र ब्रह्मको एकता बोध गराउँछन्, र भगवद्गीताले त्यसलाई निष्काम कर्मयोगमा रूपान्तरण गर्छ।",
+      "vedas_essence": "चारै वेदहरूको सार यो हो कि परम सत्य एउटै छ जसलाई ज्ञानीहरूले अनेक नामले पुकार्छन्; ब्रह्माण्डीय नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति-समरसता र विश्वकल्याण नै जीवनको मार्ग हो।"
+    },
+    {
+      "code": "brx",
+      "name": "Bodo",
+      "native": "बड़ो",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "बैदिक ग्रन्थालया सनातन गियाननि थामथामखौ ज' खालामो—ब्रै बेदआ बुहुमनि नेम (ऋत), 108 उपनिषदआ जिउमा आरो ब्रह्मनि खौसेथि, आरो भगवद गीताया निस्काम कर्मयोगखौ फोरोंङो।",
+      "vedas_essence": "मोब्रै बेदनि गुदि बाथ्राया जाबाय थार सैथोआ मोनसेल', जोंखौ गियानगोनांफोरा गुबुन गुबुन मुंजों गाबज्रियो; मुलुगनि नेम (ऋत), स्वार्थगैयै यज्ञ आरो गासैनिबो मोजां खालामनायानो जिउनि लामा।"
+    },
+    {
+      "code": "doi",
+      "name": "Dogri",
+      "native": "डोगरी",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "वैदिक ग्रन्थालय सनातन ज्ञान दी त्रिवेणी गी इकठ्ठा करदा ऐ—चार वेद ब्रह्माण्डीय ऋत, १०८ उपनिषद् आत्मा ते ब्रह्म दी एकता, ते भगवद्गीता निष्काम कर्मयोग सिखांदी ऐ।",
+      "vedas_essence": "चारें वेदें दा सार एह् ऐ जे परम सत्य इक गै ऐ जिसगी ज्ञानी मते नांएं कन्नै सद्ददे न; ब्रह्माण्डी नियम (ऋत), निःस्वार्थ यज्ञ, प्रकृति कन्नै मेल ते विश्व-भलाई गै जीवन दा राह् ऐ।"
+    },
+    {
+      "code": "sat",
+      "name": "Santhali",
+      "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "group": "indian",
+      "speech": "hi-IN",
+      "essence": "ᱵᱮᱫᱤᱠ ᱜᱨᱚᱱᱛᱷᱟᱞᱚᱭ ᱫᱚ ᱯᱩᱱ ᱵᱮᱫᱽ, ᱑᱐᱘ ᱩᱯᱚᱱᱤᱥᱚᱫᱽ ᱟᱨ ᱵᱷᱚᱜᱚᱵᱚᱫᱽ ᱜᱤᱛᱟ ᱨᱮᱭᱟᱜ ᱥᱟᱱᱟᱛᱚᱱ ᱜᱮᱭᱟᱱ ᱢᱤᱫ ᱴᱷᱮᱱ ᱮ ᱡᱟᱣᱨᱟᱭᱟ—ᱫᱷᱟᱹᱨᱛᱤ ᱨᱮᱭᱟᱜ ᱱᱤᱭᱚᱢ, ᱟᱛᱢᱟ-ᱵᱨᱚᱦᱢᱚ ᱢᱤᱫᱩᱜ ᱟᱨ ᱱᱤᱥᱠᱟᱢ ᱠᱟᱹᱢᱤ ᱨᱮᱭᱟᱜ ᱰᱟᱦᱟᱨ ᱮ ᱩᱫᱩᱜᱟ᱾",
+      "vedas_essence": "Ponea Veda-renak asol katha do hoyok kana je sari satya do mit-tan gea, jaha do giyani hor ko ayma nutum te ko hoho-a; dharti niyam (Rita), bhalai kam ar somaj kalyan ge jiwon hor kana."
+    },
+    {
+      "code": "sd",
+      "name": "Sindhi",
+      "native": "سنڌي / सिन्धी",
+      "group": "indian",
+      "speech": "ur-PK",
+      "essence": "ويدڪ گرنٿاليه سناتن علم جي ٽنهي وهڪرن کي گڏ ڪري ٿو—چار ويد ڪائناتي نظام (رت)، 108 اپنشد آتما ۽ برهم جي وحدت، ۽ ڀڳوت گيتا بي لوث ڪرم يوگ سيکاري ٿي.",
+      "vedas_essence": "چئني ويدن جو تت هي آهي ته اعليٰ سچائي هڪ ئي آهي جنهن کي عالم مختلف نالن سان سڏين ٿا؛ ڪائناتي نظام (رت)، بي غرض يگيه، فطرت سان هم آهنگي ۽ عالمي ڀلائي ئي زندگيءَ جو رستو آهي."
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "native": "English",
+      "group": "world",
+      "speech": "en-IN",
+      "essence": "Vedic Granthalaya unites the timeless triad of Sanatana Dharma: the Four Vedas reveal cosmic order (Rta) and sacred harmony; the 108 Upanishads awaken the non-dual unity of Atman and Brahman; and the Bhagavad Gita turns that realization into fearless, selfless action (Nishkama Karma).",
+      "vedas_essence": "The essence of the Four Vedas is that Truth is One though the wise call it by many names (Ekam Sat Vipra Bahudha Vadanti); living in harmony with cosmic order (Rta), selfless offering (Yajna), reverence for nature, and universal goodwill is the highest path."
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "group": "world",
+      "speech": "es-ES",
+      "essence": "Vedic Granthalaya reúne la tríada eterna del conocimiento védico: los Cuatro Vedas revelan el orden cósmico (Rta) y la armonía; los 108 Upanishads despiertan la unidad de Atman y Brahman; y el Bhagavad Gita transforma esa sabiduría en acción desinteresada (Nishkama Karma).",
+      "vedas_essence": "La esencia de los Cuatro Vedas es que la Verdad es Una, aunque los sabios la llamen por muchos nombres; vivir en armonía con el orden cósmico (Rta), la ofrenda desinteresada, la reverencia por la naturaleza y el bien universal es el camino supremo."
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native": "Français",
+      "group": "world",
+      "speech": "fr-FR",
+      "essence": "Vedic Granthalaya réunit la triade intemporelle de la sagesse védique : les Quatre Védas révèlent l'ordre cosmique (Rta), les 108 Upanishads éveillent l'unité d'Atman et de Brahman, et la Bhagavad Gita traduit cette réalisation en action désintéressée.",
+      "vedas_essence": "L'essence des Quatre Védas est que la Vérité est Une, bien que les sages l'appellent de nombreux noms ; vivre en harmonie avec l'ordre cosmique (Rta), l'offrande désintéressée, le respect de la nature et le bien universel est la voie suprême."
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "native": "Deutsch",
+      "group": "world",
+      "speech": "de-DE",
+      "essence": "Vedic Granthalaya vereint die zeitlose Trias vedischer Weisheit: die Vier Veden offenbaren die kosmische Ordnung (Rta), die 108 Upanishaden wecken die Einheit von Atman und Brahman, und die Bhagavad Gita verwandelt diese Erkenntnis in selbstloses Handeln.",
+      "vedas_essence": "Die Essenz der Vier Veden ist, dass die Wahrheit Eine ist, auch wenn die Weisen sie mit vielen Namen nennen; im Einklang mit der kosmischen Ordnung (Rta), selbstloser Hingabe, Ehrfurcht vor der Natur und universellem Wohl zu leben, ist der höchste Weg."
+    },
+    {
+      "code": "zh",
+      "name": "Chinese (Mandarin)",
+      "native": "中文",
+      "group": "world",
+      "speech": "zh-CN",
+      "essence": "《吠陀典籍馆》(Vedic Granthalaya) 汇集印度永恒智慧三部曲：四部《吠陀》揭示宇宙秩序（律）与和谐；108部《奥义书》唤醒梵我合一；《薄伽梵歌》将此觉悟化为无私行动（无欲业瑜伽）。",
+      "vedas_essence": "四吠陀的精髓在于：真理唯有一体，智者以诸名称之；顺应宇宙秩序（Rta）、无私奉献（Yajna）、敬畏自然与普世和谐乃是人生的最高之道。"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "native": "日本語",
+      "group": "world",
+      "speech": "ja-JP",
+      "essence": "ヴェーダ・グランターラヤは永遠の聖典三部作を統合します。四ヴェーダは宇宙の秩序（リタ）と調和を説き、108のウパニシャッドはアートマンとブラフマンの不二を悟らせ、バガヴァッド・ギーターはそれを無私の行為へと昇華させます。",
+      "vedas_essence": "四ヴェーダの本質は、真理は唯一であり賢者はそれを多くの名で呼ぶという教えにあります。宇宙の秩序（リタ）、無私の捧げ（ヤジュニャ）、自然への畏敬、そして万物の調和こそが最高の道です。"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "native": "العربية",
+      "group": "world",
+      "speech": "ar-SA",
+      "essence": "يجمع فيديك غرانثالايا ثلاثية الحكمة الفيدية الخالدة: الفيدا الأربع تكشف النظام الكوني (ريتا) والانسجام، والأوبنشاد الـ108 توقظ وحدة الروح والمطلق، والبهاغافاد غيتا تحوّل هذا الإدراك إلى عمل متجرد عن الأنانية.",
+      "vedas_essence": "جوهر الفيدا الأربعة هو أن الحقيقة واحدة وإن سماها الحكماء بأسماء متعددة؛ والعيش في انسجام مع النظام الكوني (ريتا)، والعطاء غير الأناني، واحترام الطبيعة، والخير الشامل هو الطريق الأسمى."
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "native": "Русский",
+      "group": "world",
+      "speech": "ru-RU",
+      "essence": "Vedic Granthalaya объединяет вечную триаду ведической мудрости: Четыре Веды раскрывают космический порядок (Рита), 108 Упанишад пробуждают единство Атмана и Брахмана, а Бхагавад-гита воплощает это знание в бескорыстном действии.",
+      "vedas_essence": "Суть Четырёх Вед в том, что Истина едина, хотя мудрецы называют её многими именами; жизнь в гармонии с космическим порядком (Рита), бескорыстное служение, почитание природы и всеобщее благо — высший путь."
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "native": "Português",
+      "group": "world",
+      "speech": "pt-BR",
+      "essence": "Vedic Granthalaya reúne a tríade atemporal da sabedoria védica: os Quatro Vedas revelam a ordem cósmica (Rta), os 108 Upanishads despertam a unidade de Atman e Brahman, e o Bhagavad Gita transforma essa realização em ação abnegada.",
+      "vedas_essence": "A essência dos Quatro Vedas é que a Verdade é Uma, embora os sábios a chamem por muitos nomes; viver em harmonia com a ordem cósmica (Rta), a oferenda altruísta, a reverência pela natureza e o bem universal é o caminho supremo."
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "native": "한국어",
+      "group": "world",
+      "speech": "ko-KR",
+      "essence": "베딕 그란탈라야는 영원한 베다 지혜의 삼부작을 하나로 모읍니다. 사베다는 우주 질서(리타)와 조화를, 108 우파니샤드는 아트만과 브라흐만의 합일을, 바가바드 기타는 그 깨달음을 무사욕의 실천(니슈카마 카르마)으로 이끌어 줍니다.",
+      "vedas_essence": "사(四) 베다의 핵심은 진리는 하나이나 현자들은 그것을 여러 이름으로 부른다는 데 있습니다. 우주적 질서(리타), 이타적 헌신(야즈냐), 자연에 대한 경외, 그리고 보편적 조화가 최고의 길입니다."
+    }
+  ],
+  "collections": [
+    {
+      "id": "gita",
+      "title": "Bhagavad Gita",
+      "sa": "श्रीमद्भगवद्गीता",
+      "folio": "गी",
+      "theme": "clay",
+      "count": "18 chapters · 700 verses",
+      "crux": "The timeless dialogue on Kurukshetra synthesizing Karma Yoga (selfless action), Jnana Yoga (wisdom), and Bhakti Yoga (devotion) into equanimity in daily life."
+    },
+    {
+      "id": "upanishads",
+      "title": "108 Upanishads",
+      "sa": "उपनिषदः",
+      "folio": "उ",
+      "theme": "indigo",
+      "count": "108 works · 8,328 passages",
+      "crux": "The Vedanta summit of the Muktika canon: inquiries into consciousness, Brahman, Atman, meditation, and liberation crowned by the four Mahavakyas."
+    },
+    {
+      "id": "rigveda",
+      "title": "Rigveda",
+      "sa": "ऋग्वेदः",
+      "folio": "ऋ",
+      "theme": "pine",
+      "count": "10 mandalas · 10,552 mantras",
+      "crux": "Humanity's oldest Vedic scripture: celebrates cosmic order (Rta), the unity of Truth ('Ekam Sat Vipra Bahudha Vadanti'), Gayatri Mantra, and Nasadiya Sukta."
+    },
+    {
+      "id": "yajurveda",
+      "title": "Yajurveda",
+      "sa": "यजुर्वेदः",
+      "folio": "य",
+      "theme": "ochre",
+      "count": "40 adhyayas · 1,975 mantras",
+      "crux": "Turns every action into sacred offering (Yajna); includes the Shiva Sankalpa Sukta, Shanti Patha, Sri Rudram, and concludes with the Isha Upanishad (Adhyaya 40)."
+    },
+    {
+      "id": "samaveda",
+      "title": "Samaveda",
+      "sa": "सामवेदः",
+      "folio": "सा",
+      "theme": "teal",
+      "count": "2 archikas · 1,875 mantras",
+      "crux": "The musical fountainhead of Indian classical music (Gandharva Veda): sets sacred mantras to melody so contemplation and devotion unite through sound."
+    },
+    {
+      "id": "atharvaveda",
+      "title": "Atharvaveda",
+      "sa": "अथर्ववेदः",
+      "folio": "अ",
+      "theme": "plum",
+      "count": "20 kandas · 5,933 mantras",
+      "crux": "Root of Ayurveda and ecological reverence: features the Prithivi Sukta ('The Earth is my mother, I am her child' — 12.1.12), healing, peace, and harmony."
+    }
+  ],
+  "landmarks": [
+    {
+      "col": "gita",
+      "sec": "2",
+      "ref": "2.47",
+      "name": "Nishkama Karma (Karmanye Vadhikaraste)",
+      "desc": "You have a right to action alone, never to its fruits."
+    },
+    {
+      "col": "gita",
+      "sec": "4",
+      "ref": "4.7",
+      "name": "Yada Yada Hi Dharmasya",
+      "desc": "Whenever righteousness declines, Dharma manifests anew."
+    },
+    {
+      "col": "gita",
+      "sec": "18",
+      "ref": "18.66",
+      "name": "Sarva-Dharman Parityajya",
+      "desc": "The culminating verse of surrender and fearlessness."
+    },
+    {
+      "col": "upanishads",
+      "sec": "isha",
+      "ref": "isha.1",
+      "name": "Isha Vasyam Idam Sarvam",
+      "desc": "All that moves in this universe is indwelt by the Divine."
+    },
+    {
+      "col": "upanishads",
+      "sec": "katha",
+      "ref": "katha.3",
+      "name": "Katha Upanishad · Nachiketa's Dialogue",
+      "desc": "Inquiry into immortality and the Self with Yama."
+    },
+    {
+      "col": "upanishads",
+      "sec": "mandukya",
+      "ref": "mandukya.1",
+      "name": "Mandukya · Om & Four States",
+      "desc": "The essence of all 108 Upanishads in 12 mantras."
+    },
+    {
+      "col": "rigveda",
+      "sec": "1",
+      "ref": "1.164.46",
+      "name": "Ekam Sat Vipra Bahudha Vadanti",
+      "desc": "Truth is One; the wise call It by many names."
+    },
+    {
+      "col": "rigveda",
+      "sec": "3",
+      "ref": "3.62.10",
+      "name": "Gayatri Mantra",
+      "desc": "Universal prayer for illumination of the intellect."
+    },
+    {
+      "col": "rigveda",
+      "sec": "10",
+      "ref": "10.129.1",
+      "name": "Nasadiya Sukta (Hymn of Creation)",
+      "desc": "Profound poetic inquiry into the origin of existence."
+    },
+    {
+      "col": "yajurveda",
+      "sec": "34",
+      "ref": "34.1",
+      "name": "Shiva Sankalpa Sukta",
+      "desc": "May my mind resolve on what is auspicious."
+    },
+    {
+      "col": "samaveda",
+      "sec": "purvarchika",
+      "ref": "Pur.1",
+      "name": "Opening Agni Chant",
+      "desc": "First musical chant of the Kauthuma Samaveda."
+    },
+    {
+      "col": "atharvaveda",
+      "sec": "12",
+      "ref": "12.1.12",
+      "name": "Prithivi Sukta (Earth Hymn)",
+      "desc": "Mata Bhumih Putro Aham Prithivyah — Earth is my mother."
+    }
+  ]
+}
