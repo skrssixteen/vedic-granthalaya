@@ -133,6 +133,10 @@
 
     .verse { padding: 18px 16px; border-top: 1px solid var(--rule); background: var(--paper); transition: background .2s, border-color .2s; }
     .verse:last-child { border-bottom: 1px solid var(--rule); }
+    .verse-jump-bar { display: inline-flex; align-items: center; gap: 5px; }
+    .verse-jump-bar input { width: 162px; padding: 6px 9px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 3px; font-size: 13px; font-family: inherit; }
+    .verse-jump-bar input:focus { outline: 2px solid color-mix(in srgb, var(--rust) 35%, transparent); border-color: var(--rust); }
+    .verse.jump-highlight { border-color: var(--rust); box-shadow: 0 0 0 3px color-mix(in srgb, var(--rust) 26%, transparent); background: color-mix(in srgb, var(--rust-soft) 45%, var(--card)); transition: box-shadow .3s, background .3s; }
     .verse.speaking { background: rgba(149,67,38,.09); border-left: 3px solid var(--rust); }
     .verse-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 13px; margin-bottom: 10px; }
     .verse-ref { font-weight: 700; color: var(--rust); font-family: var(--mono); }
@@ -275,6 +279,11 @@
           <div class="page-body">
             <div class="toolbar">
               <select id="section-select" aria-label="Select chapter, Upanishad, Mandala, or Kanda"></select>
+              <select id="verse-select" aria-label="Select specific verse, sutra, or mantra"></select>
+              <div class="verse-jump-bar">
+                <input type="text" id="verse-jump-input" placeholder="Go to 1.1, 1.2..." aria-label="Go to specific verse or mantra reference">
+                <button type="button" id="verse-jump-btn" class="btn primary-btn">Go</button>
+              </div>
               <select id="script-select" aria-label="Select Indian script">
                 <option value="devanagari">Script: Devanagari (Accented)</option>
                 <option value="devanagari_plain">Script: Devanagari (Plain)</option>
@@ -809,6 +818,15 @@ async function ensureFullCollection(cid) {
       `;
     }
 
+    const JUMP_PLACEHOLDERS = {
+      gita: 'Go to e.g. 1.1, 2.47',
+      upanishads: 'Go to e.g. isha.1, 1.2',
+      rigveda: 'Go to e.g. 1.1.1, 3.62.10',
+      yajurveda: 'Go to e.g. 1.1, 34.1',
+      samaveda: 'Go to e.g. Pur.1, 1.2',
+      atharvaveda: 'Go to e.g. 1.1.1, 12.1.12'
+    };
+
     function renderSectionDropdown() {
       const c = DATA[state.col];
       const sel = document.getElementById('section-select');
@@ -816,6 +834,82 @@ async function ensureFullCollection(cid) {
         `<option value="${idx}">${escapeHtml(s.title)} (${s.total_m || s.m.length})</option>`
       ).join('');
       sel.value = String(state.secIdx);
+      renderVerseDropdown();
+    }
+
+    function renderVerseDropdown() {
+      const c = DATA[state.col];
+      const sec = c.sections[state.secIdx] || c.sections[0];
+      const vsel = document.getElementById('verse-select');
+      const jinp = document.getElementById('verse-jump-input');
+      if (jinp) jinp.placeholder = JUMP_PLACEHOLDERS[state.col] || 'Go to 1.1, 1.2...';
+      if (!vsel || !sec) return;
+      if (!sec.m || !sec.m.length) {
+        vsel.innerHTML = '<option value="">Loading verses...</option>';
+        return;
+      }
+      vsel.innerHTML = '<option value="">Jump to verse...</option>' + sec.m.map((item, idx) =>
+        `<option value="${idx}">${escapeHtml(item[0])}</option>`
+      ).join('');
+    }
+
+    async function jumpToVerseRef(rawRef) {
+      const q = (rawRef || '').trim();
+      const status = document.getElementById('reader-status');
+      if (!q) return;
+      if (status) status.textContent = `Locating ${q}...`;
+      await ensureFullCollection(state.col);
+      const c = DATA[state.col];
+      const ql = q.toLowerCase();
+      let foundSec = -1, foundIdx = -1;
+
+      // 1. Exact ref match across all sections in the active collection
+      for (let si = 0; si < c.sections.length; si++) {
+        const idx = c.sections[si].m.findIndex(item => String(item[0]).toLowerCase() === ql);
+        if (idx !== -1) { foundSec = si; foundIdx = idx; break; }
+      }
+
+      // 2. Bare verse number in active section (e.g. "2" -> 1.2 or 2nd mantra)
+      if (foundSec === -1 && /^\d+$/.test(ql)) {
+        const curSec = c.sections[state.secIdx] || c.sections[0];
+        const n = parseInt(ql, 10);
+        let idx = curSec.m.findIndex(item => String(item[0]).toLowerCase().endsWith('.' + ql));
+        if (idx === -1 && n >= 1 && n <= curSec.m.length) idx = n - 1;
+        if (idx !== -1) { foundSec = state.secIdx; foundIdx = idx; }
+      }
+
+      // 3. Shorthand "section.verse" (e.g. "1.2" -> section 1, verse 2)
+      if (foundSec === -1 && /^\d+\.\d+$/.test(ql)) {
+        const [sn, vn] = ql.split('.').map(x => parseInt(x, 10));
+        if (sn >= 1 && sn <= c.sections.length) {
+          const sec = c.sections[sn - 1];
+          let idx = sec.m.findIndex(item => String(item[0]).toLowerCase().endsWith('.' + vn));
+          if (idx === -1 && vn >= 1 && vn <= sec.m.length) idx = vn - 1;
+          if (idx !== -1) { foundSec = sn - 1; foundIdx = idx; }
+        }
+      }
+
+      if (foundSec === -1) {
+        if (status) status.textContent = `Reference "${q}" not found in ${c.title}. Try ${JUMP_PLACEHOLDERS[state.col] || '1.1'}.`;
+        return;
+      }
+
+      state.secIdx = foundSec;
+      state.page = Math.floor(foundIdx / state.pageSize);
+      renderSectionDropdown();
+      const vsel = document.getElementById('verse-select');
+      if (vsel) vsel.value = String(foundIdx);
+      renderVerses();
+
+      const targetRef = c.sections[foundSec].m[foundIdx][0];
+      const vkey = state.col + ':' + targetRef;
+      const el = document.querySelector(`article.verse[data-vkey="${CSS.escape(vkey)}"]`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('jump-highlight');
+        setTimeout(() => el.classList.remove('jump-highlight'), 2400);
+      }
+      if (status) status.textContent = `Jumped to ${c.title} · ${targetRef}.`;
     }
 
     function renderVerses() {
@@ -1030,7 +1124,31 @@ async function ensureFullCollection(cid) {
     document.getElementById('section-select').addEventListener('change', e => {
       state.secIdx = parseInt(e.target.value, 10) || 0;
       state.page = 0;
+      renderVerseDropdown();
       renderVerses();
+    });
+    document.getElementById('verse-select').addEventListener('change', e => {
+      if (e.target.value === '') return;
+      const idx = parseInt(e.target.value, 10);
+      const sec = DATA[state.col].sections[state.secIdx];
+      if (!sec || !sec.m[idx]) return;
+      state.page = Math.floor(idx / state.pageSize);
+      renderVerses();
+      const vkey = state.col + ':' + sec.m[idx][0];
+      const el = document.querySelector(`article.verse[data-vkey="${CSS.escape(vkey)}"]`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.classList.add('jump-highlight');
+        setTimeout(() => el.classList.remove('jump-highlight'), 2400);
+      }
+      const status = document.getElementById('reader-status');
+      if (status) status.textContent = `Jumped to ${DATA[state.col].title} · ${sec.m[idx][0]}.`;
+    });
+    document.getElementById('verse-jump-btn').addEventListener('click', () => {
+      jumpToVerseRef(document.getElementById('verse-jump-input').value);
+    });
+    document.getElementById('verse-jump-input').addEventListener('keydown', e => {
+      if (e.key === 'Enter') jumpToVerseRef(e.target.value);
     });
     document.getElementById('script-select').addEventListener('change', e => {
       state.script = e.target.value;
